@@ -1,390 +1,8 @@
 {
-  "updated": "2026-12-06T09:32:54Z",
+  "updated": "2026-12-07T10:36:55Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-06": [
-      {
-        "kickoff": "09:00",
-        "matchup": "Wellington Phoenix vs Adelaide United",
-        "home": "Wellington Phoenix",
-        "away": "Adelaide United",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "13:00",
-        "matchup": "Sydney FC vs Melbourne Victory",
-        "home": "Sydney FC",
-        "away": "Melbourne Victory",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "15:30",
-        "matchup": "Persebaya Surabaya vs Persib Bandung",
-        "home": "Persebaya Surabaya",
-        "away": "Persib Bandung",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "18:30",
-        "matchup": "Genoa vs Torino",
-        "home": "Genoa",
-        "away": "Torino",
-        "competition": "Liga Italia",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "PSS Sleman vs Persita Tangerang",
-        "home": "PSS Sleman",
-        "away": "Persita Tangerang",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "20:00",
-        "matchup": "Osasuna vs Elche",
-        "home": "Osasuna",
-        "away": "Elche",
-        "competition": "Liga Spanyol",
-        "tv": "beIN Sports 2",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 2"
-        ]
-      },
-      {
-        "kickoff": "20:00",
-        "matchup": "Besiktas vs Samsunspor",
-        "home": "Besiktas",
-        "away": "Samsunspor",
-        "competition": "Liga Turki",
-        "tv": "beIN Sports 3",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 3"
-        ]
-      },
-      {
-        "kickoff": "20:00",
-        "matchup": "Black Bulls Maputo vs USM Alger",
-        "home": "Black Bulls Maputo",
-        "away": "USM Alger",
-        "competition": "Piala Konfederasi Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "20:30",
-        "matchup": "Ajax vs Utrecht",
-        "home": "Ajax",
-        "away": "Utrecht",
-        "competition": "Liga Belanda",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "20:30",
-        "matchup": "Go Ahead Eagles vs Twente",
-        "home": "Go Ahead Eagles",
-        "away": "Twente",
-        "competition": "Liga Belanda",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "21:00",
-        "matchup": "Everton vs Fulham",
-        "home": "Everton",
-        "away": "Fulham",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "21:00",
-        "matchup": "Newcastle United vs Sunderland",
-        "home": "Newcastle United",
-        "away": "Sunderland",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "21:00",
-        "matchup": "Lazio vs Atalanta",
-        "home": "Lazio",
-        "away": "Atalanta",
-        "competition": "Liga Italia",
-        "tv": "Vidio / ANTV",
-        "tvFree": [
-          "ANTV"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "21:00",
-        "matchup": "Troyes vs Lyon",
-        "home": "Troyes",
-        "away": "Lyon",
-        "competition": "Liga Prancis",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "21:30",
-        "matchup": "Schalke 04 vs Borussia Dortmund",
-        "home": "Schalke 04",
-        "away": "Borussia Dortmund",
-        "competition": "Liga Jerman",
-        "tv": "MAXStream TV",
-        "tvFree": [
-          "MAXStream TV"
-        ],
-        "tvPaid": []
-      },
-      {
-        "kickoff": "22:15",
-        "matchup": "Athletic Bilbao vs Real Madrid",
-        "home": "Athletic Bilbao",
-        "away": "Real Madrid",
-        "competition": "Liga Spanyol",
-        "tv": "beIN Sports 2",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 2"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Trabzonspor vs Corum FK",
-        "home": "Trabzonspor",
-        "away": "Corum FK",
-        "competition": "Liga Turki",
-        "tv": "beIN Sports 3",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 3"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Wiliete Benguela vs Petro Atletico",
-        "home": "Wiliete Benguela",
-        "away": "Petro Atletico",
-        "competition": "Liga Champions Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Colombe Sportive vs Simba SC",
-        "home": "Colombe Sportive",
-        "away": "Simba SC",
-        "competition": "Liga Champions Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Horoya vs Pyramids FC",
-        "home": "Horoya",
-        "away": "Pyramids FC",
-        "competition": "Liga Champions Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "ASKO Kara vs Al Ahly",
-        "home": "ASKO Kara",
-        "away": "Al Ahly",
-        "competition": "Piala Konfederasi Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "AS Real Bamako vs CS Sfaxien",
-        "home": "AS Real Bamako",
-        "away": "CS Sfaxien",
-        "competition": "Piala Konfederasi Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "23:15",
-        "matchup": "Rennes vs Brest",
-        "home": "Rennes",
-        "away": "Brest",
-        "competition": "Liga Prancis",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "23:30",
-        "matchup": "Tottenham Hotspur vs Arsenal",
-        "home": "Tottenham Hotspur",
-        "away": "Arsenal",
-        "competition": "Liga Inggris",
-        "tv": "Vidio / SCTV",
-        "tvFree": [
-          "SCTV"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "23:30",
-        "matchup": "Elversberg vs Stuttgart",
-        "home": "Elversberg",
-        "away": "Stuttgart",
-        "competition": "Liga Jerman",
-        "tv": "MAXStream TV",
-        "tvFree": [
-          "MAXStream TV"
-        ],
-        "tvPaid": []
-      }
-    ],
     "2026-12-07": [
-      {
-        "kickoff": "00:30",
-        "matchup": "Getafe vs Valencia",
-        "home": "Getafe",
-        "away": "Valencia",
-        "competition": "Liga Spanyol",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
-      {
-        "kickoff": "00:00",
-        "matchup": "Juventus vs Udinese",
-        "home": "Juventus",
-        "away": "Udinese",
-        "competition": "Liga Italia",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:00",
-        "matchup": "Nouadhibou vs ES Tunis",
-        "home": "Nouadhibou",
-        "away": "ES Tunis",
-        "competition": "Liga Champions Afrika",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "02:45",
-        "matchup": "AC Milan vs Parma",
-        "home": "AC Milan",
-        "away": "Parma",
-        "competition": "Liga Italia",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:45",
-        "matchup": "Marseille vs Nice",
-        "home": "Marseille",
-        "away": "Nice",
-        "competition": "Liga Prancis",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Atletico Madrid vs Real Betis",
-        "home": "Atletico Madrid",
-        "away": "Real Betis",
-        "competition": "Liga Spanyol",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
       {
         "kickoff": "20:45",
         "matchup": "Pakhtakor Tashkent vs Tractor",
@@ -1827,10 +1445,10 @@
         "home": "Crystal Palace",
         "away": "Manchester City",
         "competition": "Liga Inggris Wanita",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports Xtra",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports Xtra"
         ]
       },
       {
@@ -1839,10 +1457,10 @@
         "home": "Atletico Madrid",
         "away": "Valencia",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -1911,10 +1529,10 @@
         "home": "Deportivo A Coruna",
         "away": "Athletic Bilbao",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -1923,10 +1541,10 @@
         "home": "Fenerbahce",
         "away": "Trabzonspor",
         "competition": "Liga Turki",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 2",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 2"
         ]
       },
       {
@@ -1973,10 +1591,10 @@
         "home": "Real Sociedad",
         "away": "Getafe",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -2021,10 +1639,10 @@
         "home": "Real Madrid",
         "away": "Osasuna",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -2075,6 +1693,186 @@
         "competition": "BRI Super League",
         "tv": "Vidio",
         "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      }
+    ],
+    "2026-12-15": [
+      {
+        "kickoff": "00:00",
+        "matchup": "Gaziantep vs Besiktas",
+        "home": "Gaziantep",
+        "away": "Besiktas",
+        "competition": "Liga Turki",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "00:30",
+        "matchup": "Atalanta vs Genoa",
+        "home": "Atalanta",
+        "away": "Genoa",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:45",
+        "matchup": "Juventus vs Monza",
+        "home": "Juventus",
+        "away": "Monza",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Hull City vs Tottenham Hotspur",
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Espanyol vs Celta Vigo",
+        "home": "Espanyol",
+        "away": "Celta Vigo",
+        "competition": "Liga Spanyol",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "15:30",
+        "matchup": "Adelaide United vs Brisbane Roar",
+        "home": "Adelaide United",
+        "away": "Brisbane Roar",
+        "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      }
+    ],
+    "2026-12-16": [
+      {
+        "kickoff": "03:00",
+        "matchup": "Manchester City vs Bradford City",
+        "home": "Manchester City",
+        "away": "Bradford City",
+        "competition": "Piala Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Bologna vs Palermo",
+        "home": "Bologna",
+        "away": "Palermo",
+        "competition": "Coppa Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "15:30",
+        "matchup": "Persija Jakarta vs Madura United",
+        "home": "Persija Jakarta",
+        "away": "Madura United",
+        "competition": "BRI Super League",
+        "tv": "Vidio / Indosiar",
+        "tvFree": [
+          "Indosiar"
+        ],
+        "tvPaid": [
+          "Vidio"
+        ]
+      }
+    ],
+    "2026-12-17": [
+      {
+        "kickoff": "02:30",
+        "matchup": "Crystal Palace vs Sunderland",
+        "home": "Crystal Palace",
+        "away": "Sunderland",
+        "competition": "Piala Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Liverpool vs Bournemouth",
+        "home": "Liverpool",
+        "away": "Bournemouth",
+        "competition": "Piala Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Napoli vs Fiorentina",
+        "home": "Napoli",
+        "away": "Fiorentina",
+        "competition": "Coppa Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "15:30",
+        "matchup": "PSM Makassar vs Garudayaksa",
+        "home": "PSM Makassar",
+        "away": "Garudayaksa",
+        "competition": "BRI Super League",
+        "tv": "Vidio / Indosiar",
+        "tvFree": [
+          "Indosiar"
+        ],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "19:00",
+        "matchup": "Dewa United vs Isenmulang Kalteng",
+        "home": "Dewa United",
+        "away": "Isenmulang Kalteng",
+        "competition": "BRI Super League",
+        "tv": "Vidio / Indosiar",
+        "tvFree": [
+          "Indosiar"
+        ],
         "tvPaid": [
           "Vidio"
         ]
