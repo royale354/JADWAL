@@ -1,118 +1,8 @@
 {
-  "updated": "2026-12-07T10:36:55Z",
+  "updated": "2026-12-08T12:28:33Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-07": [
-      {
-        "kickoff": "20:45",
-        "matchup": "Pakhtakor Tashkent vs Tractor",
-        "home": "Pakhtakor Tashkent",
-        "away": "Tractor",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Al-Qadsiah vs Shamal",
-        "home": "Al-Qadsiah",
-        "away": "Shamal",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Al Wasl vs Al-Ittihad",
-        "home": "Al Wasl",
-        "away": "Al-Ittihad",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      }
-    ],
     "2026-12-08": [
-      {
-        "kickoff": "00:30",
-        "matchup": "Venezia vs Sassuolo",
-        "home": "Venezia",
-        "away": "Sassuolo",
-        "competition": "Liga Italia",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "01:15",
-        "matchup": "Al-Hilal vs Al Ain",
-        "home": "Al-Hilal",
-        "away": "Al Ain",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "01:15",
-        "matchup": "Al Sadd vs Al Quwa Al Jawiya",
-        "home": "Al Sadd",
-        "away": "Al Quwa Al Jawiya",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "01:15",
-        "matchup": "Esteghlal vs Neftchi Fargona",
-        "home": "Esteghlal",
-        "away": "Neftchi Fargona",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "02:45",
-        "matchup": "Fiorentina vs Cagliari",
-        "home": "Fiorentina",
-        "away": "Cagliari",
-        "competition": "Liga Italia",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Sevilla vs Malaga",
-        "home": "Sevilla",
-        "away": "Malaga",
-        "competition": "Liga Spanyol",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
       {
         "kickoff": "15:30",
         "matchup": "PSM Makassar vs Persik Kediri",
@@ -183,8 +73,11 @@
         "home": "Al Gharafa",
         "away": "Al-Nassr",
         "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
+        "tv": "Vision+ / iNews / GTV",
+        "tvFree": [
+          "iNews",
+          "GTV"
+        ],
         "tvPaid": [
           "Vision+"
         ]
@@ -197,8 +90,10 @@
         "home": "Viking",
         "away": "Feyenoord",
         "competition": "Liga Champions",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
+        "tv": "beIN Sports 1 / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "beIN Sports 1"
         ]
@@ -281,8 +176,10 @@
         "home": "Manchester United",
         "away": "RB Leipzig",
         "competition": "Liga Champions",
-        "tv": "beIN Sports 2",
-        "tvFree": [],
+        "tv": "beIN Sports 2 / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "beIN Sports 2"
         ]
@@ -395,8 +292,10 @@
         "home": "Real Betis",
         "away": "Como",
         "competition": "Liga Champions",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
+        "tv": "beIN Sports 1 / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "beIN Sports 1"
         ]
@@ -419,8 +318,10 @@
         "home": "Arsenal",
         "away": "Real Madrid",
         "competition": "Liga Champions",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
+        "tv": "beIN Sports 1 / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "beIN Sports 1"
         ]
@@ -581,8 +482,10 @@
         "home": "Hapoel Beer Sheva",
         "away": "Juventus",
         "competition": "Liga Europa",
-        "tv": "beIN Sports 3",
-        "tvFree": [],
+        "tv": "beIN Sports 3 / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "beIN Sports 3"
         ]
@@ -785,8 +688,10 @@
         "home": "Bayer Leverkusen",
         "away": "Besiktas",
         "competition": "Liga Europa",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
+        "tv": "beIN Sports Xtra / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "beIN Sports Xtra"
         ]
@@ -1046,6 +951,19 @@
         ]
       },
       {
+        "kickoff": "02:30",
+        "matchup": "Hamburger SV vs Schalke 04",
+        "home": "Hamburger SV",
+        "away": "Schalke 04",
+        "competition": "Liga Jerman",
+        "tv": "RCTI / GTV",
+        "tvFree": [
+          "RCTI",
+          "GTV"
+        ],
+        "tvPaid": []
+      },
+      {
         "kickoff": "02:45",
         "matchup": "Udinese vs Frosinone",
         "home": "Udinese",
@@ -1290,6 +1208,19 @@
         "tvPaid": [
           "beIN Sports 1"
         ]
+      },
+      {
+        "kickoff": "00:30",
+        "matchup": "Borussia Monchengladbach vs Eintracht Frankfurt",
+        "home": "Borussia Monchengladbach",
+        "away": "Eintracht Frankfurt",
+        "competition": "Liga Jerman",
+        "tv": "RCTI / GTV",
+        "tvFree": [
+          "RCTI",
+          "GTV"
+        ],
+        "tvPaid": []
       },
       {
         "kickoff": "00:30",
@@ -1705,10 +1636,10 @@
         "home": "Gaziantep",
         "away": "Besiktas",
         "competition": "Liga Turki",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 2",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 2"
         ]
       },
       {
@@ -1753,10 +1684,10 @@
         "home": "Espanyol",
         "away": "Celta Vigo",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -1784,6 +1715,18 @@
         "tvPaid": [
           "Vidio"
         ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Real Zaragoza vs Barcelona",
+        "home": "Real Zaragoza",
+        "away": "Barcelona",
+        "competition": "Copa del Rey",
+        "tv": "YouTube Hanif Thamrin",
+        "tvFree": [
+          "YouTube Hanif Thamrin"
+        ],
+        "tvPaid": []
       },
       {
         "kickoff": "03:00",
