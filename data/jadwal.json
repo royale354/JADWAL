@@ -1,213 +1,8 @@
 {
-  "updated": "2026-12-08T12:28:33Z",
+  "updated": "2026-12-09T13:48:05Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-08": [
-      {
-        "kickoff": "15:30",
-        "matchup": "PSM Makassar vs Persik Kediri",
-        "home": "PSM Makassar",
-        "away": "Persik Kediri",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Isenmulang Kalteng vs Persija Jakarta",
-        "home": "Isenmulang Kalteng",
-        "away": "Persija Jakarta",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Madura United vs Bali United",
-        "home": "Madura United",
-        "away": "Bali United",
-        "competition": "BRI Super League",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "20:00",
-        "matchup": "Napoli vs Club Brugge",
-        "home": "Napoli",
-        "away": "Club Brugge",
-        "competition": "UEFA Youth League",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
-      {
-        "kickoff": "22:00",
-        "matchup": "Bayern Munich vs Slavia Praha",
-        "home": "Bayern Munich",
-        "away": "Slavia Praha",
-        "competition": "UEFA Youth League",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Al Gharafa vs Al-Nassr",
-        "home": "Al Gharafa",
-        "away": "Al-Nassr",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+ / iNews / GTV",
-        "tvFree": [
-          "iNews",
-          "GTV"
-        ],
-        "tvPaid": [
-          "Vision+"
-        ]
-      }
-    ],
     "2029-12-09": [
-      {
-        "kickoff": "00:45",
-        "matchup": "Viking vs Feyenoord",
-        "home": "Viking",
-        "away": "Feyenoord",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports 1 / SCTV",
-        "tvFree": [
-          "SCTV"
-        ],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
-      {
-        "kickoff": "00:45",
-        "matchup": "Villarreal vs Sabah FK",
-        "home": "Villarreal",
-        "away": "Sabah FK",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports 3",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 3"
-        ]
-      },
-      {
-        "kickoff": "01:15",
-        "matchup": "Al-Ahli vs Shabab Al-Ahli",
-        "home": "Al-Ahli",
-        "away": "Shabab Al-Ahli",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "AEK Athens vs Galatasaray",
-        "home": "AEK Athens",
-        "away": "Galatasaray",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Aston Villa vs PSG",
-        "home": "Aston Villa",
-        "away": "PSG",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports 3",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 3"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Barcelona vs Manchester City",
-        "home": "Barcelona",
-        "away": "Manchester City",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports 1",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports 1"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Bayern Munich vs Slavia Praha",
-        "home": "Bayern Munich",
-        "away": "Slavia Praha",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Manchester United vs RB Leipzig",
-        "home": "Manchester United",
-        "away": "RB Leipzig",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports 2 / SCTV",
-        "tvFree": [
-          "SCTV"
-        ],
-        "tvPaid": [
-          "beIN Sports 2"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "AS Roma vs Sporting CP",
-        "home": "AS Roma",
-        "away": "Sporting CP",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Napoli vs Club Brugge",
-        "home": "Napoli",
-        "away": "Club Brugge",
-        "competition": "Liga Champions",
-        "tv": "beIN Sports Xtra",
-        "tvFree": [],
-        "tvPaid": [
-          "beIN Sports Xtra"
-        ]
-      },
       {
         "kickoff": "15:30",
         "matchup": "Arema FC vs Java United",
@@ -1811,6 +1606,308 @@
         "matchup": "Dewa United vs Isenmulang Kalteng",
         "home": "Dewa United",
         "away": "Isenmulang Kalteng",
+        "competition": "BRI Super League",
+        "tv": "Vidio / Indosiar",
+        "tvFree": [
+          "Indosiar"
+        ],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Ajax vs Getafe",
+        "home": "Ajax",
+        "away": "Getafe",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Atalanta vs Mjallby",
+        "home": "Atalanta",
+        "away": "Mjallby",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Borac Banja Luka vs Riga FC",
+        "home": "Borac Banja Luka",
+        "away": "Riga FC",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Braga vs Egnatia",
+        "home": "Braga",
+        "away": "Egnatia",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "CSKA Sofia vs Thun",
+        "home": "CSKA Sofia",
+        "away": "Thun",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Midtjylland vs Hajduk Split",
+        "home": "Midtjylland",
+        "away": "Hajduk Split",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Nordsjaelland vs KuPS",
+        "home": "Nordsjaelland",
+        "away": "KuPS",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Twente vs Kairat Almaty",
+        "home": "Twente",
+        "away": "Kairat Almaty",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Crvena Zvezda vs Trabzonspor",
+        "home": "Crvena Zvezda",
+        "away": "Trabzonspor",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Kauno Zalgiris vs Freiburg",
+        "home": "Kauno Zalgiris",
+        "away": "Freiburg",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Gent vs Brann",
+        "home": "Gent",
+        "away": "Brann",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Inter Club d'Escaldes vs AGF",
+        "home": "Inter Club d'Escaldes",
+        "away": "AGF",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Jablonec vs Iberia 1999",
+        "home": "Jablonec",
+        "away": "Iberia 1999",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Lugano vs Sint-Truiden",
+        "home": "Lugano",
+        "away": "Sint-Truiden",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "AS Monaco vs Lincoln Red Imps",
+        "home": "AS Monaco",
+        "away": "Lincoln Red Imps",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Pafos FC vs Hearts",
+        "home": "Pafos FC",
+        "away": "Hearts",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Panathinaikos vs Brighton & Hove Albion",
+        "home": "Panathinaikos",
+        "away": "Brighton & Hove Albion",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Universitatea Craiova vs Copenhagen",
+        "home": "Universitatea Craiova",
+        "away": "Copenhagen",
+        "competition": "Liga Konferensi",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Fleetwood Town vs Everton",
+        "home": "Fleetwood Town",
+        "away": "Everton",
+        "competition": "Piala Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Real Avila vs Real Madrid",
+        "home": "Real Avila",
+        "away": "Real Madrid",
+        "competition": "Copa del Rey",
+        "tv": "YouTube Hanif Thamrin",
+        "tvFree": [
+          "YouTube Hanif Thamrin"
+        ],
+        "tvPaid": []
+      },
+      {
+        "kickoff": "15:30",
+        "matchup": "Persik Kediri vs Java United",
+        "home": "Persik Kediri",
+        "away": "Java United",
+        "competition": "BRI Super League",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "15:30",
+        "matchup": "PSS Sleman vs Persijap Jepara",
+        "home": "PSS Sleman",
+        "away": "Persijap Jepara",
+        "competition": "BRI Super League",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "15:40",
+        "matchup": "Sydney FC vs Perth Glory",
+        "home": "Sydney FC",
+        "away": "Perth Glory",
+        "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      },
+      {
+        "kickoff": "19:00",
+        "matchup": "Bali United vs PSIM Yogyakarta",
+        "home": "Bali United",
+        "away": "PSIM Yogyakarta",
+        "competition": "BRI Super League",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "19:00",
+        "matchup": "Persita Tangerang vs Persebaya Surabaya",
+        "home": "Persita Tangerang",
+        "away": "Persebaya Surabaya",
         "competition": "BRI Super League",
         "tv": "Vidio / Indosiar",
         "tvFree": [
