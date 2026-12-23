@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:04:52Z",
+  "updated": "2026-12-23T07:57:30Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
     "2026-12-22": [
@@ -593,6 +593,56 @@
         "home": "Central Coast Mariners",
         "away": "Melbourne City",
         "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      }
+    ],
+    "2027-01-01": [
+      {
+        "kickoff": "00:00",
+        "matchup": "Al-Ittihad vs Al-Taawoun",
+        "home": "Al-Ittihad",
+        "away": "Al-Taawoun",
+        "competition": "Saudi Pro League",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      },
+      {
+        "kickoff": "11:00",
+        "matchup": "Auckland FC vs Adelaide United",
+        "home": "Auckland FC",
+        "away": "Adelaide United",
+        "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      },
+      {
+        "kickoff": "15:00",
+        "matchup": "Western Sydney Wanderers vs Macarthur",
+        "home": "Western Sydney Wanderers",
+        "away": "Macarthur",
+        "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      },
+      {
+        "kickoff": "23:30",
+        "matchup": "Al-Nassr vs Al-Hilal",
+        "home": "Al-Nassr",
+        "away": "Al-Hilal",
+        "competition": "Saudi Pro League",
         "tv": "SPOTV",
         "tvFree": [],
         "tvPaid": [
