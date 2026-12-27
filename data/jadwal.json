@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:53:29Z",
+  "updated": "2026-12-27T07:53:43Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
     "2026-12-26": [
@@ -85,8 +85,10 @@
         "home": "Aston Villa",
         "away": "Leeds United",
         "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
+        "tv": "Vidio / Moji",
+        "tvFree": [
+          "Moji"
+        ],
         "tvPaid": [
           "Vidio"
         ]
@@ -147,8 +149,10 @@
         "home": "Hull City",
         "away": "Liverpool",
         "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
+        "tv": "Vidio / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "Vidio"
         ]
@@ -159,8 +163,10 @@
         "home": "Newcastle United",
         "away": "Manchester City",
         "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
+        "tv": "Vidio / SCTV",
+        "tvFree": [
+          "SCTV"
+        ],
         "tvPaid": [
           "Vidio"
         ]
@@ -231,8 +237,10 @@
         "home": "Al-Nassr",
         "away": "Al-Wasl",
         "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+",
-        "tvFree": [],
+        "tv": "Vision+ / RCTI",
+        "tvFree": [
+          "RCTI"
+        ],
         "tvPaid": [
           "Vision+"
         ]
@@ -684,9 +692,21 @@
         "tvPaid": [
           "beIN Sports"
         ]
+      },
+      {
+        "kickoff": "23:30",
+        "matchup": "Al-Qadsiah vs Al-Khaleej",
+        "home": "Al-Qadsiah",
+        "away": "Al-Khaleej",
+        "competition": "Saudi Pro League",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
       }
     ],
-    "2026-01-03": [
+    "2027-01-03": [
       {
         "kickoff": "00:00",
         "matchup": "AS Roma vs Frosinone",
@@ -925,6 +945,80 @@
         "tvFree": [],
         "tvPaid": [
           "Vidio"
+        ]
+      }
+    ],
+    "2027-01-04": [
+      {
+        "kickoff": "00:00",
+        "matchup": "Parma vs Napoli",
+        "home": "Parma",
+        "away": "Napoli",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "00:30",
+        "matchup": "Malaga vs Elche",
+        "home": "Malaga",
+        "away": "Elche",
+        "competition": "Liga Spanyol",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "00:30",
+        "matchup": "Racing Santander vs Athletic Bilbao",
+        "home": "Racing Santander",
+        "away": "Athletic Bilbao",
+        "competition": "Liga Spanyol",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
+        ]
+      },
+      {
+        "kickoff": "02:45",
+        "matchup": "Bologna vs Juventus",
+        "home": "Bologna",
+        "away": "Juventus",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:45",
+        "matchup": "Lens vs PSG",
+        "home": "Lens",
+        "away": "PSG",
+        "competition": "Liga Prancis",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Celta Vigo vs Deportivo A Coruna",
+        "home": "Celta Vigo",
+        "away": "Deportivo A Coruna",
+        "competition": "Liga Spanyol",
+        "tv": "beIN Sports",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports"
         ]
       }
     ]
