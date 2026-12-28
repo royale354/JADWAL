@@ -1,276 +1,8 @@
 {
-  "updated": "2026-12-27T07:53:43Z",
+  "updated": "2026-12-28T08:55:34Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-26": [
-      {
-        "kickoff": "15:30",
-        "matchup": "Bali United vs Persebaya Surabaya",
-        "home": "Bali United",
-        "away": "Persebaya Surabaya",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "15:30",
-        "matchup": "Java United vs Dewa United Banten",
-        "home": "Java United",
-        "away": "Dewa United Banten",
-        "competition": "BRI Super League",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "15:40",
-        "matchup": "Western Sydney Wanderers vs Newcastle Jets",
-        "home": "Western Sydney Wanderers",
-        "away": "Newcastle Jets",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Garudayaksa vs Isenmulang Kalteng",
-        "home": "Garudayaksa",
-        "away": "Isenmulang Kalteng",
-        "competition": "BRI Super League",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Persijap Jepara vs PSM Makassar",
-        "home": "Persijap Jepara",
-        "away": "PSM Makassar",
-        "competition": "BRI Super League",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "PSS Sleman vs Persija Jakarta",
-        "home": "PSS Sleman",
-        "away": "Persija Jakarta",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:30",
-        "matchup": "Aston Villa vs Leeds United",
-        "home": "Aston Villa",
-        "away": "Leeds United",
-        "competition": "Liga Inggris",
-        "tv": "Vidio / Moji",
-        "tvFree": [
-          "Moji"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "22:00",
-        "matchup": "Everton vs Sunderland",
-        "home": "Everton",
-        "away": "Sunderland",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "22:00",
-        "matchup": "Fulham vs Brighton & Hove Albion",
-        "home": "Fulham",
-        "away": "Brighton & Hove Albion",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "22:00",
-        "matchup": "Ipswich Town vs Brentford",
-        "home": "Ipswich Town",
-        "away": "Brentford",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "22:00",
-        "matchup": "Tottenham Hotspur vs Bournemouth",
-        "home": "Tottenham Hotspur",
-        "away": "Bournemouth",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      }
-    ],
-    "2026-12-27": [
-      {
-        "kickoff": "00:30",
-        "matchup": "Hull City vs Liverpool",
-        "home": "Hull City",
-        "away": "Liverpool",
-        "competition": "Liga Inggris",
-        "tv": "Vidio / SCTV",
-        "tvFree": [
-          "SCTV"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "03:00",
-        "matchup": "Newcastle United vs Manchester City",
-        "home": "Newcastle United",
-        "away": "Manchester City",
-        "competition": "Liga Inggris",
-        "tv": "Vidio / SCTV",
-        "tvFree": [
-          "SCTV"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "14:00",
-        "matchup": "Melbourne City vs Auckland FC",
-        "home": "Melbourne City",
-        "away": "Auckland FC",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "16:00",
-        "matchup": "Adelaide United vs Central Coast Mariners",
-        "home": "Adelaide United",
-        "away": "Central Coast Mariners",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Bhayangkara Presisi Lampung vs Persik Kediri",
-        "home": "Bhayangkara Presisi Lampung",
-        "away": "Persik Kediri",
-        "competition": "BRI Super League",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Persib Bandung vs PSIM Yogyakarta",
-        "home": "Persib Bandung",
-        "away": "PSIM Yogyakarta",
-        "competition": "BRI Super League",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "21:00",
-        "matchup": "Coventry City vs Chelsea",
-        "home": "Coventry City",
-        "away": "Chelsea",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "23:00",
-        "matchup": "Al-Nassr vs Al-Wasl",
-        "home": "Al-Nassr",
-        "away": "Al-Wasl",
-        "competition": "Liga Champions Asia Elite",
-        "tv": "Vision+ / RCTI",
-        "tvFree": [
-          "RCTI"
-        ],
-        "tvPaid": [
-          "Vision+"
-        ]
-      },
-      {
-        "kickoff": "23:30",
-        "matchup": "Manchester United vs Nottingham Forest",
-        "home": "Manchester United",
-        "away": "Nottingham Forest",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      }
-    ],
     "2026-12-28": [
-      {
-        "kickoff": "02:00",
-        "matchup": "Crystal Palace vs Arsenal",
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
       {
         "kickoff": "15:00",
         "matchup": "Sydney FC vs Macarthur",
@@ -591,10 +323,10 @@
         "home": "Rayo Vallecano",
         "away": "Atletico Madrid",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -687,10 +419,10 @@
         "home": "Levante",
         "away": "Valencia",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -737,10 +469,10 @@
         "home": "Real Sociedad",
         "away": "Osasuna",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -761,10 +493,10 @@
         "home": "Espanyol",
         "away": "Barcelona",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -845,10 +577,10 @@
         "home": "Villarreal",
         "away": "Sevilla",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -905,10 +637,10 @@
         "home": "Real Madrid",
         "away": "Getafe",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -967,10 +699,10 @@
         "home": "Malaga",
         "away": "Elche",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 2",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 2"
         ]
       },
       {
@@ -979,10 +711,10 @@
         "home": "Racing Santander",
         "away": "Athletic Bilbao",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
         ]
       },
       {
@@ -1015,10 +747,170 @@
         "home": "Celta Vigo",
         "away": "Deportivo A Coruna",
         "competition": "Liga Spanyol",
-        "tv": "beIN Sports",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "beIN Sports"
+          "beIN Sports 1"
+        ]
+      }
+    ],
+    "2027-01-05": [
+      {
+        "kickoff": "03:00",
+        "matchup": "Real Betis vs Deportivo Alaves",
+        "home": "Real Betis",
+        "away": "Deportivo Alaves",
+        "competition": "Liga Spanyol",
+        "tv": "beIN Sports 1",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports 1"
+        ]
+      }
+    ],
+    "2027-01-06": [
+      {
+        "kickoff": "00:30",
+        "matchup": "Genoa vs Monza",
+        "home": "Genoa",
+        "away": "Monza",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "00:30",
+        "matchup": "Venezia vs AS Roma",
+        "home": "Venezia",
+        "away": "AS Roma",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Arsenal vs Brentford",
+        "home": "Arsenal",
+        "away": "Brentford",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Brighton & Hove Albion vs Bournemouth",
+        "home": "Brighton & Hove Albion",
+        "away": "Bournemouth",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Everton vs Aston Villa",
+        "home": "Everton",
+        "away": "Aston Villa",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Nottingham Forest vs Hull City",
+        "home": "Nottingham Forest",
+        "away": "Hull City",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:45",
+        "matchup": "AC Milan vs Fiorentina",
+        "home": "AC Milan",
+        "away": "Fiorentina",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Rayo Majadahonda vs Atletico Madrid",
+        "home": "Rayo Majadahonda",
+        "away": "Atletico Madrid",
+        "competition": "Copa del Rey",
+        "tv": "YouTube",
+        "tvFree": [
+          "YouTube"
+        ],
+        "tvPaid": []
+      },
+      {
+        "kickoff": "03:15",
+        "matchup": "Sunderland vs Liverpool",
+        "home": "Sunderland",
+        "away": "Liverpool",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "18:30",
+        "matchup": "Juventus vs Torino",
+        "home": "Juventus",
+        "away": "Torino",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "21:00",
+        "matchup": "Frosinone vs Bologna",
+        "home": "Frosinone",
+        "away": "Bologna",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "",
+        "matchup": " vs ",
+        "home": "",
+        "away": "",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
         ]
       }
     ]
