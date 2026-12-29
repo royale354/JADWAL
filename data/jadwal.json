@@ -1,49 +1,7 @@
 {
-  "updated": "2026-12-28T08:55:34Z",
+  "updated": "2026-12-29T08:53:14Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-28": [
-      {
-        "kickoff": "15:00",
-        "matchup": "Sydney FC vs Macarthur",
-        "home": "Sydney FC",
-        "away": "Macarthur",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "15:30",
-        "matchup": "Arema FC vs Persita Tangerang",
-        "home": "Arema FC",
-        "away": "Persita Tangerang",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "19:00",
-        "matchup": "Borneo FC Samarinda vs Madura United",
-        "home": "Borneo FC Samarinda",
-        "away": "Madura United",
-        "competition": "BRI Super League",
-        "tv": "Vidio / Indosiar",
-        "tvFree": [
-          "Indosiar"
-        ],
-        "tvPaid": [
-          "Vidio"
-        ]
-      }
-    ],
     "2026-12-29": [
       {
         "kickoff": "15:00",
@@ -902,15 +860,199 @@
         ]
       },
       {
-        "kickoff": "",
-        "matchup": " vs ",
-        "home": "",
-        "away": "",
+        "kickoff": "21:00",
+        "matchup": "Lecce vs Parma",
+        "home": "Lecce",
+        "away": "Parma",
         "competition": "Liga Italia",
         "tv": "Vidio",
         "tvFree": [],
         "tvPaid": [
           "Vidio"
+        ]
+      }
+    ],
+    "2027-01-07": [
+      {
+        "kickoff": "00:00",
+        "matchup": "Atalanta vs Como",
+        "home": "Atalanta",
+        "away": "Como",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Crystal Palace vs Chelsea",
+        "home": "Crystal Palace",
+        "away": "Chelsea",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Fulham vs Tottenham Hotspur",
+        "home": "Fulham",
+        "away": "Tottenham Hotspur",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:30",
+        "matchup": "Ipswich Town vs Coventry City",
+        "home": "Ipswich Town",
+        "away": "Coventry City",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:45",
+        "matchup": "Lazio vs Inter Milan",
+        "home": "Lazio",
+        "away": "Inter Milan",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "CE Europa vs Real Madrid",
+        "home": "CE Europa",
+        "away": "Real Madrid",
+        "competition": "Copa del Rey",
+        "tv": "YouTube",
+        "tvFree": [
+          "YouTube"
+        ],
+        "tvPaid": []
+      },
+      {
+        "kickoff": "03:15",
+        "matchup": "Leeds United vs Manchester City",
+        "home": "Leeds United",
+        "away": "Manchester City",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "23:30",
+        "matchup": "Al-Fateh vs Al-Nassr",
+        "home": "Al-Fateh",
+        "away": "Al-Nassr",
+        "competition": "Saudi Pro League",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      }
+    ],
+    "2027-01-08": [
+      {
+        "kickoff": "00:30",
+        "matchup": "Sassuolo vs Udinese",
+        "home": "Sassuolo",
+        "away": "Udinese",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "02:45",
+        "matchup": "Napoli vs Cagliari",
+        "home": "Napoli",
+        "away": "Cagliari",
+        "competition": "Liga Italia",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Manchester United vs Newcastle United",
+        "home": "Manchester United",
+        "away": "Newcastle United",
+        "competition": "Liga Inggris",
+        "tv": "Vidio",
+        "tvFree": [],
+        "tvPaid": [
+          "Vidio"
+        ]
+      },
+      {
+        "kickoff": "03:00",
+        "matchup": "Sporting Gijon vs Barcelona",
+        "home": "Sporting Gijon",
+        "away": "Barcelona",
+        "competition": "Copa del Rey",
+        "tv": "YouTube",
+        "tvFree": [
+          "YouTube"
+        ],
+        "tvPaid": []
+      },
+      {
+        "kickoff": "15:40",
+        "matchup": "Central Coast Mariners vs Western Sydney Wanderers",
+        "home": "Central Coast Mariners",
+        "away": "Western Sydney Wanderers",
+        "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      },
+      {
+        "kickoff": "17:45",
+        "matchup": "Perth Glory vs Macarthur",
+        "home": "Perth Glory",
+        "away": "Macarthur",
+        "competition": "Liga Australia",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
+        ]
+      },
+      {
+        "kickoff": "20:35",
+        "matchup": "Al-Faisaly vs Al-Hilal",
+        "home": "Al-Faisaly",
+        "away": "Al-Hilal",
+        "competition": "Saudi Pro League",
+        "tv": "SPOTV",
+        "tvFree": [],
+        "tvPaid": [
+          "SPOTV"
         ]
       }
     ]
