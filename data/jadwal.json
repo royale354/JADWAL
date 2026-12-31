@@ -1,58 +1,8 @@
 {
-  "updated": "2026-12-30T08:44:49Z",
+  "updated": "2026-12-31T08:41:32Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-29": [
-      {
-        "kickoff": "15:00",
-        "matchup": "Melbourne Victory vs Wellington Phoenix",
-        "home": "Melbourne Victory",
-        "away": "Wellington Phoenix",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      }
-    ],
     "2026-12-30": [
-      {
-        "kickoff": "02:30",
-        "matchup": "Hull City vs Leeds United",
-        "home": "Hull City",
-        "away": "Leeds United",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:30",
-        "matchup": "Tottenham Hotspur vs Brighton & Hove Albion",
-        "home": "Tottenham Hotspur",
-        "away": "Brighton & Hove Albion",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "03:15",
-        "matchup": "Everton vs Manchester City",
-        "home": "Everton",
-        "away": "Manchester City",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
       {
         "kickoff": "15:40",
         "matchup": "Brisbane Roar vs Perth Glory",
