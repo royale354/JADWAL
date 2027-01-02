@@ -1,182 +1,8 @@
 {
-  "updated": "2027-01-01T08:57:35Z",
+  "updated": "2027-01-02T08:36:51Z",
   "source": "https://www.goal.com/id/berita/jadwal-tv-siaran-langsung-sepakbola-hari-ini/1qomojcjyge9n1nr2voxutdc1n",
   "schedules": {
-    "2026-12-30": [
-      {
-        "kickoff": "15:40",
-        "matchup": "Brisbane Roar vs Perth Glory",
-        "home": "Brisbane Roar",
-        "away": "Perth Glory",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      }
-    ],
-    "2026-12-31": [
-      {
-        "kickoff": "02:30",
-        "matchup": "Coventry City vs Brentford",
-        "home": "Coventry City",
-        "away": "Brentford",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:30",
-        "matchup": "Crystal Palace vs Bournemouth",
-        "home": "Crystal Palace",
-        "away": "Bournemouth",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:30",
-        "matchup": "Fulham vs Arsenal",
-        "home": "Fulham",
-        "away": "Arsenal",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:30",
-        "matchup": "Manchester United vs Sunderland",
-        "home": "Manchester United",
-        "away": "Sunderland",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "02:30",
-        "matchup": "Newcastle United vs Nottingham Forest",
-        "home": "Newcastle United",
-        "away": "Nottingham Forest",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "03:15",
-        "matchup": "Aston Villa vs Liverpool",
-        "home": "Aston Villa",
-        "away": "Liverpool",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "03:15",
-        "matchup": "Ipswich Town vs Chelsea",
-        "home": "Ipswich Town",
-        "away": "Chelsea",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
-      {
-        "kickoff": "15:00",
-        "matchup": "Central Coast Mariners vs Melbourne City",
-        "home": "Central Coast Mariners",
-        "away": "Melbourne City",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      }
-    ],
-    "2027-01-01": [
-      {
-        "kickoff": "00:00",
-        "matchup": "Al-Ittihad vs Al-Taawoun",
-        "home": "Al-Ittihad",
-        "away": "Al-Taawoun",
-        "competition": "Saudi Pro League",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "11:00",
-        "matchup": "Auckland FC vs Adelaide United",
-        "home": "Auckland FC",
-        "away": "Adelaide United",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "15:00",
-        "matchup": "Western Sydney Wanderers vs Macarthur",
-        "home": "Western Sydney Wanderers",
-        "away": "Macarthur",
-        "competition": "Liga Australia",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      },
-      {
-        "kickoff": "23:30",
-        "matchup": "Al-Nassr vs Al-Hilal",
-        "home": "Al-Nassr",
-        "away": "Al-Hilal",
-        "competition": "Saudi Pro League",
-        "tv": "SPOTV",
-        "tvFree": [],
-        "tvPaid": [
-          "SPOTV"
-        ]
-      }
-    ],
     "2027-01-02": [
-      {
-        "kickoff": "03:00",
-        "matchup": "Leeds United vs Everton",
-        "home": "Leeds United",
-        "away": "Everton",
-        "competition": "Liga Inggris",
-        "tv": "Vidio",
-        "tvFree": [],
-        "tvPaid": [
-          "Vidio"
-        ]
-      },
       {
         "kickoff": "11:00",
         "matchup": "Wellington Phoenix vs Newcastle Jets",
@@ -975,10 +801,10 @@
         "home": "Central Coast Mariners",
         "away": "Western Sydney Wanderers",
         "competition": "Liga Australia",
-        "tv": "SPOTV",
+        "tv": "SPOTV 2",
         "tvFree": [],
         "tvPaid": [
-          "SPOTV"
+          "SPOTV 2"
         ]
       },
       {
@@ -987,22 +813,34 @@
         "home": "Perth Glory",
         "away": "Macarthur",
         "competition": "Liga Australia",
-        "tv": "SPOTV",
+        "tv": "SPOTV 2",
         "tvFree": [],
         "tvPaid": [
-          "SPOTV"
+          "SPOTV 2"
         ]
       },
       {
-        "kickoff": "20:35",
-        "matchup": "Al-Faisaly vs Al-Hilal",
-        "home": "Al-Faisaly",
-        "away": "Al-Hilal",
-        "competition": "Saudi Pro League",
-        "tv": "SPOTV",
+        "kickoff": "20:00",
+        "matchup": "Singida Black Stars vs Red Arrows",
+        "home": "Singida Black Stars",
+        "away": "Red Arrows",
+        "competition": "Piala Konfederasi Afrika",
+        "tv": "beIN Sports 1",
         "tvFree": [],
         "tvPaid": [
-          "SPOTV"
+          "beIN Sports 1"
+        ]
+      },
+      {
+        "kickoff": "23:00",
+        "matchup": "Al Ahly Tripoli vs Durban City Arrows",
+        "home": "Al Ahly Tripoli",
+        "away": "Durban City Arrows",
+        "competition": "Piala Konfederasi Afrika",
+        "tv": "beIN Sports 1",
+        "tvFree": [],
+        "tvPaid": [
+          "beIN Sports 1"
         ]
       }
     ]
